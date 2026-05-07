@@ -21,11 +21,3 @@ Tools catalog page after enabling GitHub Pages:
 ```text
 https://Ebineser777.github.io/iotforge-tools/
 ```
-
-## How To Publish
-
-1. Create a GitHub repository named `iotforge-tools`.
-2. Upload this catalog folder to the repository.
-3. Enable GitHub Pages from the `main` branch and `/root` folder.
-4. Create a GitHub Release.
-5. Upload `BeaconMonitor-win32-x64-gateway-report.zip` as a release asset.
